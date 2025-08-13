@@ -277,3 +277,109 @@ footer p {
     font-size: 12.5px;
     margin-top: 25px;
 }
+
+@media (max-width: 991px) and (min-width: 768px) {
+    .games, .games2 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+    }
+    .block {
+        max-height: 280px;
+    }
+    .block img {
+        height: 180px;
+    }
+    .game-title h2 {
+        font-size: 16px;
+    }
+    .title h1 {
+        font-size: 30px;
+    }
+    .logo img {
+        width: 32px;
+        height: 32px;
+    }
+    .logo h3 {
+        font-size: 11px;
+    }
+    .search-inp {
+        width: 250px;
+    }
+}
+
+/* Маленькие планшеты и большие телефоны */
+@media (max-width: 767px) and (min-width: 481px) {
+    .games, .games2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .block img {
+        height: 150px;
+    }
+    .game-title h2 {
+        font-size: 14px;
+    }
+    .title h1 {
+        font-size: 22px;
+        text-align: center;
+    }
+    .logo img {
+        width: 28px;
+        height: 28px;
+    }
+    .logo h3 {
+        font-size: 9px;
+    }
+    .search-inp {
+        width: 180px;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+    .social-logo {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 480px) {
+    .games, .games2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .block img {
+        height: 120px;
+    }
+    .game-title h2 {
+        font-size: 13px;
+    }
+    .title h1 {
+        font-size: 18px;
+    }
+    .logo img {
+        width: 25px;
+        height: 25px;
+    }
+    .logo h3 {
+        font-size: 8px;
+    }
+    .search-inp {
+        width: 160px;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        padding: 10px 0;
+    }
+    .social-logo {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+}
